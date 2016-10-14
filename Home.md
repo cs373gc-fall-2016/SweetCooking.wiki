@@ -1,3 +1,20 @@
-Welcome to the SweetCooking wiki!
+# SweetCooking.me
 
-SweetCooking will allow the user to type in certain ingredients and find recipes that fit those ingredients. 
+### Members
+Guande Lyu, Evan Carrillo, Alex Irion, Kristofer Vandercook, Rafik Rizik, Jake Mayo, Lei Lin 
+
+# Introduction
+What is the problem?
+What are the use cases?
+
+# Design
+RESTful API
+
+# Tools
+front-end, back-end, embedding-media services
+
+# Hosting
+How did we set up AWS server?
+
+
+
