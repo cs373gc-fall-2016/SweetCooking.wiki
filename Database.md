@@ -1,12 +1,12 @@
 #Database
 
 The database is organized into the following tables:
-- Ingredient
-- Product
-- Recipe
-- Lifestyle
-- Category
-- Nutrition
+- [Ingredient](#ingredient)
+- [Product](#product)
+- [Recipe](#recipe)
+- [Lifestyle](#lifestyle)
+- [Category](#category)
+- [Nutrition](#nutrition)
 
 ![](http://yuml.me/58e78d83)
 
