@@ -1,6 +1,6 @@
 #AWS Hosting
 
-Our decision to use AWS was based on the fact that its used more commonly in industry and a few of our team members already had some familiarity using it.  We followed Amazon's online guides for setting up the server and another online tutorial on how to best configure our server to host the Sweetcooking.me website.  The following are all of the steps we took to set everything up:
+Our decision to host the sweetcooking.me dynamic website on AWS was based on the fact that it's more commonly used in industry and a few of our team members already had some familiarity using it.  We followed Amazon's online guides for setting up the server and another online tutorial on how to best configure our server to host the Sweetcooking.me website.  The following are all of the steps we took to set everything up:
 
 - Create AWS EC2 instance
   - Ubuntu with t2.micro plan
