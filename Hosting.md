@@ -7,7 +7,8 @@ Our decision to use AWS was based on the fact that its used more commonly in ind
   - Added public port 80 for public HTTP access
   - Downloaded RSA private key for ssh access to machine
 
-After this we were able to connect to our server!  
+After this we were able to connect to our server via ssh!  
+
 - Configure EC2 server to host a flask application
   - Install apache2 web server
   - Change apache2 config file to point to local directory that our flask app will run in
