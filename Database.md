@@ -37,7 +37,7 @@ Table for storing the various recipes
 
 **name** - the name of the recipe  
 **price** - price per oz in US dollars (can definitely vary, we're just shooting for a good average here)    
-**origin** - country of origin of recipe (i.e. italian, chinese, etc.) 
+**origin** - country of origin of recipe (i.e. italian, chinese, etc.)  
 **cooktime** - amount of time it takes to make the recipe in minutes   
 **category** - category of food this recipe falls under  
 **ingredients** - various ingredients in this recipe  
