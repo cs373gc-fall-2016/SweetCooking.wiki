@@ -1,6 +1,3 @@
-#Back End
-we used flask and flask-alchemy to set up the backend with a local database. The a package flask structure which involves having the application run in root, with an app folder that contains templates and static files for our project. The app folder also contains our __init__.py as well as basic configurations which involve setting up a connection to our database. We have two way of running out flask application, the first being python run.py and the second is with a bash script that uses the built in 'flask run' functionality. This bash script also gives us debugging info. This flask application will run on our Amazon Web Services instance. If at any point our database models change we are requires to run a python script called db_create.py which reinitialized the models into the database.
-
 #Flask
 Flask is a popular web framework implemented in python. It runs the application, routes urls, renders templates, and runs the API. 
 
