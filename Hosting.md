@@ -28,6 +28,7 @@ Our decision to host the SweetCooking.me dynamic website on AWS was based on the
 >     $ sudo apt-get update
 >     $ sudo apt-get install apache2
 >     $ sudo apt-get install libapache2-mod-wsgi
+>     Other settings to apache2 config file
 
 3. Install Flask
 >     $ sudo apt-get install python-pip
