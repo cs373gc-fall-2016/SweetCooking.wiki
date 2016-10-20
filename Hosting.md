@@ -29,10 +29,23 @@ Our decision to host the SweetCooking.me dynamic website on AWS was based on the
 
 1. SSH into your instance using the appropriate keys.
 
-2. Install the apache Webserver and mod_wsgi  
-`$ sudo apt-get update  
-$ sudo apt-get install apache2  
-$ sudo apt-get install libapache2-mod-wsgi`
+2. Install the Apache Webserver and mod_wsgi  
+>     $ sudo apt-get update
+>     $ sudo apt-get install apache2
+>     $ sudo apt-get install libapache2-mod-wsgi
+
+3. Install Flask
+>     $ sudo apt-get install python-pip
+>     $ sudo pip install flask
+
+4. Create a directory for the flask app
+>     $ mkdir ~/flaskapp
+>     $ sudo ln -sT ~/flaskapp /var/www/html/flaskapp
+
+5. Clone the git repo in the newly created directory
+
+6. Start the apache2 server
+
 - Configure EC2 server to host a flask application
   - Install apache2 web server
   - Change apache2 config file to point to local directory that our flask app will run in
@@ -42,6 +55,12 @@ $ sudo apt-get install libapache2-mod-wsgi`
   - Move flask application into local directory that apache2 server is pointing to
   - Start apache2 server
   - Website is up and running!!!
+
+##Resolving a Domain Name to the EC2 Instance
+
+1. Go to namecheap.com and make an account for a free domain name.
+
+2. Use Amazon Route53 to map the IP address of the EC2 instance to the domain name
 
 - Resolve SweetCooking.me domain name to IP address of our server
   - Used Namecheap.com to acquire a free domain name
