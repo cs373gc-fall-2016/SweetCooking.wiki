@@ -1,4 +1,4 @@
-![](https://github.com/cs373gc-fall-2016/SweetCooking/blob/master/Website/pic/Logo.png)
+![](https://github.com/cs373gc-fall-2016/SweetCooking/blob/master/app/static/images/Logo.png)
 # SweetCooking.me
 This is the final project(s) for Dr. Glenn Downing's Fall 2016 Software Engineering class. The project is broken down into three different phases. Currently SweetCooking is in phase I.
 
