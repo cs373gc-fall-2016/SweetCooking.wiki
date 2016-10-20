@@ -14,6 +14,8 @@ Our decision to host the SweetCooking.me dynamic website on AWS was based on the
 
 5. Select the t2.micro plan.
 
+6. Add ssh port 20 private (for team configuration) and HTTP port 80 public access (for access via internet browser)
+
 6. Proceed with the default options, making sure to either use the key pair generated with your account or generating a new key pair when prompted.
 
 7. At the end, select Launch Instance to run the AWS instance.
