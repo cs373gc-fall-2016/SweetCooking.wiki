@@ -8,7 +8,7 @@ The database is organized into the following tables:
 - [Category](#category)
 - [Nutrition](#nutrition)
 
-![](http://yuml.me/58e78d83)
+![](http://yuml.me/34598ae0)
 
 ###Ingredient
 Table for storing the various ingredients
