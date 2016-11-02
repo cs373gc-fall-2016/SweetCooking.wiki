@@ -84,7 +84,7 @@ Spoonacular provides a wonderful API for just about all things food. They provid
 If Spoonacular is so great, why even bother with anything else? Well, the answer to that is it can be a real pain parse through and get details about ingredients in a recipe using just the Spoonacular API. Luckily the USDA provides access to its expansive nutritional database. You can query for food products and ingredients and they will provide a wealth of information, from basics like calories to the every nutrient in a food. Access to the API is free and only requires registration to get an access key. However, it is rate limited to one thousand requests per hour, so massive scraping endeavors are not recommended.
 
 ##The Scraper
-So with those APIs, how did we actually scrape all our data? Excellent question! I'm so glad you asked! Our scraper code can be found in the conveniently named scraper.py. But let's go through and see what does what.
+So with those APIs, how did we actually scrape all our data? Excellent question! I'm so glad you asked! Our scraper code can be found in the conveniently named [scraper.py](https://github.com/cs373gc-fall-2016/SweetCooking/blob/master/scraper.py). But let's go through and see what does what.
 
 ###makeLifestyles
 This makes the basics for the various lifestyles that we offer. Because there are so few lifestyles, these aren't actually scraped, we just make them and put them in the database.
