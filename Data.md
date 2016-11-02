@@ -82,3 +82,23 @@ Spoonacular provides a wonderful API for just about all things food. They provid
 
 ##USDA
 If Spoonacular is so great, why even bother with anything else? Well, the answer to that is it can be a real pain parse through and get details about ingredients in a recipe using just the Spoonacular API. Luckily the USDA provides access to its expansive nutritional database. You can query for food products and ingredients and they will provide a wealth of information, from basics like calories to the every nutrient in a food. Access to the API is free and only requires registration to get an access key. However, it is rate limited to one thousand requests per hour, so massive scraping endeavors are not recommended.
+
+##The Scraper
+So with those APIs, how did we actually scrape all our data? Excellent question! I'm so glad you asked! Our scraper code can be found in the conveniently named scraper.py. But let's go through and see what does what.
+
+###makeLifestyles
+This makes the basics for the various lifestyles that we offer. Because there are so few lifestyles, these aren't actually scraped, we just make them and put them in the database.
+
+###makeProducts
+This handy little function is responsible for populating our database with products. We got together and made a list of general product ideas to search for. MakeProducts goes through this list of keywords and starts by making a query to Spoonacular and requesting 25 results. From the results it parses the various details that we are concerned with. It uses a lot getXXX helper functions that just use regular expressions to grab the information for XXX. For some reason a product wasn't guaranteed to have a serving size associated with it, so we simply put that attribute as unknown if it wasn't included. Spoonacular gives products and recipes various "badges" which represent details about said product or recipe. [ProcessProdBadges](#processprodbadges) parses through all this badge info and builds a list of lifestyles that a product should be added to based off it. Once all information had been processed, we make a new product and add it to the database session. Changes are committed after a keyword is fully processed.
+
+###makeRecipes
+As you can probably guess, this function populates our database with various recipes. Spoonacular provides a handy little API call that just returns completely random recipes. We make use of this to grab 50 random recipes at a time. For each of those recipes, we first make sure that they aren't already in our database and then proceed to parse through the data. Unfortunately, Spoonacular returns a bit of html code in the instructions for making a recipe, so we had to do some regular expression parsing to filter that out. It also returns badge information in a different format than it does for products, so a different helper function ([getLifestylesForRecipes](#getlifestylesforrecipes)) is used to figure out what lifestyles to associate with a recipe. Next comes the tricky part. Each ingredient in the recipe must be created and added to the database if it's not already there. The helper function [getIngredients](#getingredients) is responsible for this. When first populating the database we could only make about 50 recipes at once before exhausting our thousand request to the USDA database. As we kept adding more recipes and our ingredient database started filling up, we didn't have to make as many new ingredients per recipe so the process sped up as we went along. Once we parse through all the information, a new recipe is made. Then for each ingredient in the recipe, we make a new Ingredientlist that links the recipe and ingredient and keeps track of the appropriate amount and unit information. Ingredientlists are added to the session upon creation and everything is committed at the end of processing a recipe.
+
+###getIngredients
+
+###getLifestylesForRecipes
+
+###processProdBadges
+
+###updateIngredientLifestyle
