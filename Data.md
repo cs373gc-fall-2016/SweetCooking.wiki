@@ -71,3 +71,7 @@ Table for mapping ingredients to recipes along with amounts for that recipe
 **unit** - unit of measurement for the ingredient  
 **ingredient** - the ingredient id  
 **recipe** - the recipe id  
+
+#Scraping
+
+Now that you've seen all the wonderful data that we provide, you might very well be wondering how we filled that database with useful things. Did we ask grandma for all her super secret family recipes? Did we hold up the local grocery store and copy down as much product information as we could before the cops arrived? Did we use some RESTful APIs provided by Spoonacular and the USDA? The answer is all of the above! (Well, except the first two)
