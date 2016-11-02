@@ -3,6 +3,6 @@
 * [Introduction](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Introduction)  
 * [Front End](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Front-End-Tools)  
 * [Back End](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Back-End-Tools)  
-* [Data](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Database)
+* [Data](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Data)
 * [Hosting](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Hosting)
 * [Design](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Design)
