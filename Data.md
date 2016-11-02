@@ -76,5 +76,9 @@ Table for mapping ingredients to recipes along with amounts for that recipe
 
 Now that you've seen all the wonderful data that we provide, you might very well be wondering how we filled that database with useful things. Did we ask grandma for all her super secret family recipes? Did we hold up the local grocery store and copy down as much product information as we could before the cops arrived? Did we use some RESTful APIs provided by [Spoonacular](https://spoonacular.com/food-api) and the [USDA](https://ndb.nal.usda.gov/ndb/api/doc)? The answer is all of the above! (Well, except the first two)
 
+##APIs
 ###Spoonacular
 Spoonacular provides a wonderful API for just about all things food. They provide many details about recipes and products. You can search based off of keywords, ingredients, type of recipe (i.e. Italian, Chinese, American) dietary restrictions, dietary preferences, and much more options. Results can be as detailed as where in the grocery store you're likely to find a particular ingredient. This was definitely the workhorse for most of our data scraping. They provide a tiered service that starts out free and start to cost money after a certain amount of requests. They also offer free unlimited access for limited time periods to college students and hackathons. You can visit their site for more details.
+
+##USDA
+If Spoonacular is so great, why even bother with anything else? Well, the answer to that is it can be a real pain parse through and get details about ingredients in a recipe using just the Spoonacular API. Luckily the USDA provides access to its expansive nutritional database. You can query for food products and ingredients and they will provide a wealth of information, from basics like calories to the every nutrient in a food. Access to the API is free and only requires registration to get an access key. However, it is rate limited to one thousand requests per hour, so massive scraping endeavors are not recommended.
