@@ -8,36 +8,45 @@ Bill would like to see an updated logo that represents the website.
 
 ###About Page
 User Story Score: 2
+
 Mark would like an about page on our website that gives a basic biography of each member of the team.
 
 ###Search Bar
 User Story Score: 8
+
 Luke would like to utilize a search bar to look up specific items in our database that he is interested in.
 
 ###Images For Pages
 User Story Score: 3
+
 John would like to see images that correspond to each page so that he could get a better representation of what he is looking at.
 
 ###Update Wiki
 User Story Score: 2
+
 Josh would like to see an updated WIKI so that he could understand the purpose of our site as well as how to use it.
 
 ###Update Database
 User Story Score: 8
+
 Peter would like to see an updated database that contains real information pulled from spoonacular.
 
 ###Nutritional Facts
 User Story Score: 3
+
 Bob would like to see to see nutritional facts about each product to help him stay on a healthy lifestyle.
 
 ###Correct URL
 User Story Score: 5
+
 Michael would like to see the sweetcooking URL instead of the AWS URL when going to our website
 
 ###Carousel Pages
 User Story Score: 5
+
 John wants the ability to carousel from one table to another by clicking on appropriate key words that exist in other tables.
 
 ###Static Web Page
-`User Story Score: 8
+User Story Score: 8
+
 Tom wants a static website that shows four tables including food product, lifestyle, ingredient and recipes.
