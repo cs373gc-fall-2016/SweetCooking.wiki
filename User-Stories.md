@@ -3,6 +3,7 @@ Our team decided to use PlanItpoker to create our user stories and determine a p
 
 ###Update Logo
 User Story Score: 2
+
 Bill would like to see an updated logo that represents the website.
 
 ###About Page
