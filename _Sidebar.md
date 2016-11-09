@@ -8,3 +8,4 @@
   * [Scraping](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Data#scraping)
 * [Hosting](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Hosting)
 * [Design](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Design)
+* [User Stories](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/User-Stories)
