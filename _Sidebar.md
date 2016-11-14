@@ -6,7 +6,7 @@
 * [Data](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Data)
   * [Database](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Data#database)
   * [Scraping](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Data#scraping)
-  * [Searching](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Search)
 * [Hosting](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Hosting)
 * [Design](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Design)
 * [User Stories](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/User-Stories)
+* [Searching](https://github.com/cs373gc-fall-2016/SweetCooking/wiki/Search)
