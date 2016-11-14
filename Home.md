@@ -28,7 +28,7 @@ Major responsibilities include site design and being the public face of sweetcoo
 ###Rafik Rizik
 A handsome billionaire who's wealth is exceeded only by his looks. He may not dress like a billionaire but don't make him mad or he'll buy the company you work for and fire you.
 
-Major responsibilities include back end, dev ops and starting a kickstarter because he certainly not going to waste his own money on us.
+Major responsibilities include back end, dev ops and starting a kickstarter because he's certainly not going to waste his own money on us.
 ###Kristofer Vandercook
 A man of mystery about which little is known. He is a master of misdirection... or maybe he's a novice. Nobody is quite sure. He swears Evan can't read his emails... at least not the real ones.
 
